@@ -16,23 +16,25 @@ Information pertaining to contributor contact information
 
 ## siteinfo
 Information pertaining to site location, description, and data date range. Data is considered to occur at a site when there is unique soil temperature and vegetation data that can occur at it, and thus sites may be in close proximity to each other (meters away) as long as they each have a distinct data set. 
+
 | Column | Description |
 | ------ | ----------- |
-|site_id | Primary key |
-|site_name| location name|
-|lat | Latitude |
-|long | Longitude |
-|MAAT | Mean annual temperature in degrees C |
-|Dist_type | Disturbance description if applicable|
+| site_id | Primary key |
+| site_name | location name|
+| lat | Latitude |
+| long | Longitude |
+| MAAT | Mean annual temperature in degrees C |
+| Dist_type | Disturbance description if applicable|
 | Vege_z | Vegetation zone: boreal or tundra |
-|PF_Zone | Permafrost zone: dc=discontinuous, c=continuous,  s=sporadic|
-|ctbr_id| Foreign key from contributor|
-|elev| Site elevation in m |
-|year_beg| Year that temperature data begins |
-|year_end | Year that temperature data ends |
-|doy_beg | Day of year that temperature data begins |
-|doy_end | Day of year that temperature data ends|
-|dist_hist | Years since disturbance occurred |
+| PF_Zone | Permafrost zone: dc=discontinuous, c=continuous,  s=sporadic |
+| ctbr_id | Foreign key from contributor |
+| elev | Site elevation in m |
+| year_beg | Year that temperature data begins |
+| year_end | Year that temperature data ends |
+| doy_beg | Day of year that temperature data begins |
+| doy_end | Day of year that temperature data ends |
+| dist_hist | Years since disturbance occurred |
+
 
 ## soil
 This table describes any relevant soil information.
